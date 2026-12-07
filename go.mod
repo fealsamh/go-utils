@@ -5,7 +5,7 @@ go 1.27
 require (
 	github.com/google/jsonschema-go v0.4.3
 	github.com/lib/pq v1.12.3
-	github.com/modelcontextprotocol/go-sdk v1.9.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/mobile v0.0.0-20261202152028-1141fba19917
 	google.golang.org/appengine/v2 v2.1.0
